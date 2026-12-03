@@ -1,11 +1,11 @@
 {
  "product": "ALIEF_PIPINGPRO",
- "version": "1.2.1",
+ "version": "1.2.2",
  "date": "2026-12-03",
- "notes": "ALIEF PIPING PRO 1.2.1\n- Manifold digambar seperti gambar galangan: badan header (valve chest) dengan valve menempel, blind flange di ujung tertutup, nama dan ukuran di dalam badan (bilga, ballast, fuel oil, fresh water, cargo).\n- Ballast: suction manifold + filling / transfer manifold, tee tiap tangki di antaranya.\n- Manifold bertag MF, masuk Equipment List dan Material Take-off; detail tipikal manifold di lembar 2; simbol manifold di editor.\n- Overflow service tank (daily tank) ke tangki storage fuel oil terdekat (bukan dirty oil tank); opsi pilih tangki.\n- Update otomatis lewat repo GitHub aktif.",
- "size": 7394489,
- "sha256": "d0066ecb67a72a8b7ae6ba076557ee999eddf071763cad1d72fa0f6e811c8262",
- "url": "https://raw.githubusercontent.com/aliefen/alief-pipingpro-update/main/app-1.2.1.zip",
+ "notes": "ALIEF PIPING PRO 1.2.2\n- P02 Sounding, Filling & Air Pipe: side profile (tampak samping) dengan posisi air pipe, sounding pipe dan filling; plan view di bawahnya dengan skala yang sama.\n- Tag per fitting (AH, SP, SC, FC) di profile, plan, Tank Pipe Schedule dan daftar komponen.\n- Peletakan sesuai aturan kelas (air pipe titik tertinggi, sounding dekat suction, self-closing cock di kamar mesin, F.O. filling station P & S).\n- Detail tiap jenis fitting di lembar 1 (air pipe head, sounding deck piece, self-closing cock, F.O. / F.W. filling) dan detail lain di lembar 2.\n- Legend dan tabel aturan peletakan; check list kelas ditambah; take-off pipa air/sounding/filling dari profile.",
+ "size": 7703343,
+ "sha256": "c41e52197d747c5434354f0768624794d42da56f3287b402f093c72807a0c53a",
+ "url": "https://raw.githubusercontent.com/aliefen/alief-pipingpro-update/main/app-1.2.2.zip",
  "min_installed": "1.0.0",
- "signature": "dF+cxl+8paJDOdnF5Q5B97W7DvTlD3GEmp49Wu70XcXvIJ2rWe19RywJYutUj+nS/+sZemKofERcEH6WshG3Cg=="
+ "signature": "zrquYnhvfRTRfIdVAJtBIESmrUsCk84f8+uIC0otyOsmXtJWvjJ/8W7a7Z5+3ytxs1BUZYBYBP0L8eIkAz2uBw=="
 }
