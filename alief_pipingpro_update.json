@@ -1,11 +1,11 @@
 {
  "product": "ALIEF_PIPINGPRO",
- "version": "1.2.0",
+ "version": "1.2.1",
  "date": "2026-12-03",
- "notes": "ALIEF PIPING PRO 1.2.0\n- Manifold (valve chest) untuk sistem bertangki banyak: ballast, bilga, fuel oil, cargo, fresh water.\n- Ballast: header hisap + header pengisian / transfer, transfer antar tangki; sambungan pompa bilga ke bilge holding tank.\n- Fuel oil: suction manifold, filling / transfer manifold, transfer antar tangki storage, overflow service tank ke storage dengan sight glass, LAH dan LAL.\n- Cargo: tank valve manifold, opsi multi-grade (1 / 2 grade, segregasi dua valve + spectacle flange), opsi flow meter discharge 0 / 1 / 2.\n- Pipa bersilangan tanpa sambungan digambar dengan lompatan setengah lingkaran (jump); pilihan gaya di halaman Ship data.\n- Check list kelas ditambah (manifold, transfer, overflow, alarm level, segregasi grade).",
- "size": 7191920,
- "sha256": "565461b818f473ca217d549459b066b21239fc8b3d89af5e36e059b0286d13e2",
- "url": "https://raw.githubusercontent.com/aliefen/alief-pipingpro-update/main/app-1.2.0.zip",
+ "notes": "ALIEF PIPING PRO 1.2.1\n- Manifold digambar seperti gambar galangan: badan header (valve chest) dengan valve menempel, blind flange di ujung tertutup, nama dan ukuran di dalam badan (bilga, ballast, fuel oil, fresh water, cargo).\n- Ballast: suction manifold + filling / transfer manifold, tee tiap tangki di antaranya.\n- Manifold bertag MF, masuk Equipment List dan Material Take-off; detail tipikal manifold di lembar 2; simbol manifold di editor.\n- Overflow service tank (daily tank) ke tangki storage fuel oil terdekat (bukan dirty oil tank); opsi pilih tangki.\n- Update otomatis lewat repo GitHub aktif.",
+ "size": 7394489,
+ "sha256": "d0066ecb67a72a8b7ae6ba076557ee999eddf071763cad1d72fa0f6e811c8262",
+ "url": "https://raw.githubusercontent.com/aliefen/alief-pipingpro-update/main/app-1.2.1.zip",
  "min_installed": "1.0.0",
- "signature": "7aV4diNNyzS4wHWZyRB+onbiAqmqpcPyclIorjXD8wCMyrJb1xcTr3msUbXQQ1WJxz3c9RBai3DG+oIcczCqBA=="
+ "signature": "dF+cxl+8paJDOdnF5Q5B97W7DvTlD3GEmp49Wu70XcXvIJ2rWe19RywJYutUj+nS/+sZemKofERcEH6WshG3Cg=="
 }
