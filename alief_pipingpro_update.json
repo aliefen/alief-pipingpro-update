@@ -1,0 +1,11 @@
+{
+ "product": "ALIEF_PIPINGPRO",
+ "version": "1.2.0",
+ "date": "2026-12-03",
+ "notes": "ALIEF PIPING PRO 1.2.0\n- Manifold (valve chest) untuk sistem bertangki banyak: ballast, bilga, fuel oil, cargo, fresh water.\n- Ballast: header hisap + header pengisian / transfer, transfer antar tangki; sambungan pompa bilga ke bilge holding tank.\n- Fuel oil: suction manifold, filling / transfer manifold, transfer antar tangki storage, overflow service tank ke storage dengan sight glass, LAH dan LAL.\n- Cargo: tank valve manifold, opsi multi-grade (1 / 2 grade, segregasi dua valve + spectacle flange), opsi flow meter discharge 0 / 1 / 2.\n- Pipa bersilangan tanpa sambungan digambar dengan lompatan setengah lingkaran (jump); pilihan gaya di halaman Ship data.\n- Check list kelas ditambah (manifold, transfer, overflow, alarm level, segregasi grade).",
+ "size": 7191920,
+ "sha256": "565461b818f473ca217d549459b066b21239fc8b3d89af5e36e059b0286d13e2",
+ "url": "https://raw.githubusercontent.com/aliefen/alief-pipingpro-update/main/app-1.2.0.zip",
+ "min_installed": "1.0.0",
+ "signature": "7aV4diNNyzS4wHWZyRB+onbiAqmqpcPyclIorjXD8wCMyrJb1xcTr3msUbXQQ1WJxz3c9RBai3DG+oIcczCqBA=="
+}
