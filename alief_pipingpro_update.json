@@ -1,11 +1,11 @@
 {
  "product": "ALIEF_PIPINGPRO",
- "version": "1.2.2",
- "date": "2026-12-03",
- "notes": "ALIEF PIPING PRO 1.2.2\n- P02 Sounding, Filling & Air Pipe: side profile (tampak samping) dengan posisi air pipe, sounding pipe dan filling; plan view di bawahnya dengan skala yang sama.\n- Tag per fitting (AH, SP, SC, FC) di profile, plan, Tank Pipe Schedule dan daftar komponen.\n- Peletakan sesuai aturan kelas (air pipe titik tertinggi, sounding dekat suction, self-closing cock di kamar mesin, F.O. filling station P & S).\n- Detail tiap jenis fitting di lembar 1 (air pipe head, sounding deck piece, self-closing cock, F.O. / F.W. filling) dan detail lain di lembar 2.\n- Legend dan tabel aturan peletakan; check list kelas ditambah; take-off pipa air/sounding/filling dari profile.",
- "size": 7703343,
- "sha256": "c41e52197d747c5434354f0768624794d42da56f3287b402f093c72807a0c53a",
- "url": "https://raw.githubusercontent.com/aliefen/alief-pipingpro-update/main/app-1.2.2.zip",
+ "version": "1.3.0",
+ "date": "2026-12-23",
+ "notes": "ALIEF PIPING PRO 1.3.0\n- Fitur baru DAMAGE CONTROL PLAN (gambar P DC, DXF) sesuai SOLAS II-1 Reg.19, IMO MSC.1/Circ.1245 (+Circ.1570) dan aturan kelas BKI / IACS.\n- Import GA membaca profile dan semua deck plan, nomor gading + tick mark, dan sekat kedap air dari profile; tabel particulars label + nilai terpisah terbaca; DXF dengan tabel tanpa nama dibersihkan otomatis.\n- Halaman baru '4. Damage control input': usulan otomatis pintu WT/WeT, hatch, ventilator, sea valve, pompa & valve bilga / ballast, bilge alarm, air & sounding pipe; template Excel export / import.\n- Lembar 1: profile + deck plans, batas kedap air merah, tangki diarsir, nomor referensi, legend, daftar kompartemen. Lembar 2: tabel bukaan (lokasi, closing appliance, kontrol, indikator, status di laut), check list, instruksi nakhoda.\n- Laporan Word/PDF dan Excel take-off memuat Damage Control Plan.",
+ "size": 8710451,
+ "sha256": "473d64f170e00f1fc77199fc5d020ac40d08604bf71d7d28086b198e187754c0",
+ "url": "https://raw.githubusercontent.com/aliefen/alief-pipingpro-update/main/app-1.3.0.zip",
  "min_installed": "1.0.0",
- "signature": "zrquYnhvfRTRfIdVAJtBIESmrUsCk84f8+uIC0otyOsmXtJWvjJ/8W7a7Z5+3ytxs1BUZYBYBP0L8eIkAz2uBw=="
+ "signature": "Xi6qQdjT6acUvRNmkD36SULMXdr4/YJ6Da/XBC/kRvy84xX8PXIBqiMSTArFmkQdn5SEukX0iZGUqk6olaZFAA=="
 }
