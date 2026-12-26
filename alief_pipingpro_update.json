@@ -1,11 +1,11 @@
 {
  "product": "ALIEF_PIPINGPRO",
- "version": "1.3.1",
+ "version": "1.3.2",
  "date": "2026-12-26",
- "notes": "ALIEF PIPING PRO 1.3.1\n- Damage Control Plan: empat gambar untuk di-upload (DXF atau PDF vektor) - General Arrangement, Tank Capacity Plan, Pump Room and Engine Room Layout, Bilge-Ballast-Fire System.\n- Bila gambar Bilge, Ballast and Fire System tidak di-upload, diagram dibuat otomatis oleh program pada lembar tersendiri.\n- Gambar PDF hasil plot CAD sekarang bisa dibaca (isi LOA, B, D di Ship data).\n- Pembacaan GA / TCP diperbaiki: gambar tidak lagi keluar dari frame, sekat dari deck plan, sekat memanjang, label WTD / WeTD / ESC / S.C.",
- "size": 10152832,
- "sha256": "86756f558add08eaf7f2ec4ad5486263aaf100eae6e55ac4d90294545b773cff",
- "url": "https://raw.githubusercontent.com/aliefen/alief-pipingpro-update/main/app-1.3.1.zip",
+ "notes": "ALIEF PIPING PRO 1.3.2\n- Upload gambar (GA, Tank Capacity Plan, Pump Room / Engine Room Layout, Bilge-Ballast-Fire) pindah ke halaman Tanks and spaces; datanya dipakai semua diagram dan laporan.\n- Tinggi tangki dihitung dari base line pada pandangan profile; volume, LCG, VCG dari tabel kapasitas. Kolom baru Bottom above BL.\n- Tank Capacity Plan dengan beberapa tank plan (format STABPRO) terbaca benar; arsiran dan simbol tidak lagi keluar dari lambung / frame.\n- Daftar peralatan pada layout kamar mesin dibaca: kapasitas pompa terpasang dipakai di diagram dan perhitungan.\n- Status dokumen di kop gambar, daftar dokumen plan approval di laporan. Lebar kolom semua tabel bisa diatur dan disimpan.\n- Logo perusahaan di kop gambar tidak lagi terbalik.",
+ "size": 10296127,
+ "sha256": "45c59208147debe88c16372c3641ebd08b5dcbd06d3787b526541d3bebc4b7f7",
+ "url": "https://raw.githubusercontent.com/aliefen/alief-pipingpro-update/main/app-1.3.2.zip",
  "min_installed": "1.0.0",
- "signature": "OUiGy7ZKFkyaK5YuUcacitKBfTQxy9nlJaUeIlLBh3Ni4DFOdbYa/Bruv3DX4k1emVW5NJsKcyYFRde49jHKDg=="
+ "signature": "2p6NPA0bxf4MmzPxHFTZJd5L6BSmAlbdRjx2vtQTTRFrYQWD3daqHvDyBF4Xlst3XpT6j6EkmlF6wPV3dM5sDw=="
 }
