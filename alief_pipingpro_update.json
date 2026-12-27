@@ -3,9 +3,9 @@
  "version": "1.4.0",
  "date": "2026-12-27",
  "notes": "ALIEF PIPING PRO 1.4.0\n- Sistem baru: Steering Gear Hydraulic System (gambar P09) - skema hidrolik, perhitungan torsi kemudi, silinder, pompa, relief valve, tangki, check list kelas (SOLAS II-1 Reg.29/30, IACS UR M42).\n- MTO (Material Take-Off): jendela MTO di toolbar, sheet 'MTO summary' pada Excel, dan bab MTO pada laporan Word / PDF.\n- Font gambar modern (Segoe UI, judul dan kepala tabel Semibold); bisa dipilih di Ship data.\n- Perbaikan kerapian: valve dan flexible joint suplai mesin pada gambar Fuel Oil, general note yang berlanjut ke kolom kanan.",
- "size": 11017636,
- "sha256": "34a729889ae91279fd9241f2cbbb11ddec9257d95429e4cdd3ec8939294e60c9",
+ "size": 11017641,
+ "sha256": "897c92a4593637a8a1694d1b0e4d42dad98235e3a2a3791279b0f8e53efe31c7",
  "url": "https://raw.githubusercontent.com/aliefen/alief-pipingpro-update/main/app-1.4.0.zip",
  "min_installed": "1.0.0",
- "signature": "tnjdeeEGYqL1sfKsdAsGCocoVGNsUlIYigDBletl6mExlA84BZjnnQDamiODEofXy8sv6da/AD0+5PpszFjZAw=="
+ "signature": "HQAqoNMkiDmknaWq3W67qtBw/5r5rDoFg1F0C5iZTxKgsOdOxsD44CPZwggwjxOtrCiYct/SufdyfYZsX8qJAQ=="
 }
