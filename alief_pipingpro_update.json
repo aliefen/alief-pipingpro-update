@@ -1,11 +1,11 @@
 {
  "product": "ALIEF_PIPINGPRO",
- "version": "1.4.1",
+ "version": "1.4.2",
  "date": "2026-12-27",
- "notes": "ALIEF PIPING PRO 1.4.1\n- Gambar P09 Steering Gear: lembar baru 'Steering Gear Layout' (lembar 3) - profile, main deck dan below main deck dengan underlay General Arrangement, rute pipa hidrolik, balon nomor item dan parts list, detail arrangement steering gear, section at rudder stock dan cylinder foundation.\n- Opsi baru: posisi rudder stock, steering stand di wheelhouse, tinggi tiller; jumlah rudder bebas (1, 2, 3).\n- Panjang pipa hidrolik pada perhitungan dan MTO diukur dari rute pada layout.\n- Perbaikan warna pipa hidrolik pada preview.",
- "size": 11391084,
- "sha256": "2327203efe873c27004258dc46b3a8c9ef0346d642c2704b0a365582f5d90870",
- "url": "https://raw.githubusercontent.com/aliefen/alief-pipingpro-update/main/app-1.4.1.zip",
+ "notes": "ALIEF PIPING PRO 1.4.2\n- MTO: tab / sheet baru 'Pump list' - semua pompa dari semua sistem (tag, kapasitas, head / tekanan, tipe, penggerak, kW) dengan 3 usulan maker.\n- MTO: tab 'Pump makers' - 3 maker per kelompok pompa, bisa diedit; disimpan di project dan menjadi default project baru.\n- Pump list juga ditulis ke Excel 'Piping MTO and Schedules' dan ke bab MTO pada laporan Word / PDF.",
+ "size": 11668800,
+ "sha256": "1344c1a7f54346497581e44f77fa837bdf695e63dcb922d93c56609e282c77f0",
+ "url": "https://raw.githubusercontent.com/aliefen/alief-pipingpro-update/main/app-1.4.2.zip",
  "min_installed": "1.0.0",
- "signature": "cpKLpuVL/JZe2GVX08w1BA1sZRcs2BUnCXd76c2DOczuWW/jfImgAS+v5A5Z8rcS34NLj2YMaN7awK2a3AxZDQ=="
+ "signature": "H2g1o/mwMIVum6SwQfrWyOhF5LHY7PgszLuw1G1aeF9Ayf4SgqaZ7zuYokTr6bSnHGAl4ty6Pwo2m7WYANKLAA=="
 }
