@@ -1,11 +1,11 @@
 {
  "product": "ALIEF_PIPINGPRO",
- "version": "1.4.2",
- "date": "2026-12-27",
- "notes": "ALIEF PIPING PRO 1.4.2\n- MTO: tab / sheet baru 'Pump list' - semua pompa dari semua sistem (tag, kapasitas, head / tekanan, tipe, penggerak, kW) dengan 3 usulan maker.\n- MTO: tab 'Pump makers' - 3 maker per kelompok pompa, bisa diedit; disimpan di project dan menjadi default project baru.\n- Pump list juga ditulis ke Excel 'Piping MTO and Schedules' dan ke bab MTO pada laporan Word / PDF.",
- "size": 11668800,
- "sha256": "1344c1a7f54346497581e44f77fa837bdf695e63dcb922d93c56609e282c77f0",
- "url": "https://raw.githubusercontent.com/aliefen/alief-pipingpro-update/main/app-1.4.2.zip",
+ "version": "1.5.0",
+ "date": "2026-12-28",
+ "notes": "Sistem baru P15: sprinkler (wet / dry / pre-action), deluge dan water spray dengan pilihan jenis dan aturan, gambar DXF, hitungan, arrangement nozzle.\nLaporan Word / PDF: tema warna cerah dan font modern yang bisa dipilih.\nTampilan software ditata ulang: satu baris toolbar, lembar kerja lebih luas, warna cerah, huruf lebih kecil, mode fokus F11.",
+ "size": 13106119,
+ "sha256": "51d34e04e841d4be8d3946722d5f19b440b067002f3d9bfc1c111da368df270b",
+ "url": "https://raw.githubusercontent.com/aliefen/alief-pipingpro-update/main/app-1.5.0.zip",
  "min_installed": "1.0.0",
- "signature": "H2g1o/mwMIVum6SwQfrWyOhF5LHY7PgszLuw1G1aeF9Ayf4SgqaZ7zuYokTr6bSnHGAl4ty6Pwo2m7WYANKLAA=="
+ "signature": "HobumHWIvR9zgxlG/VSynHrS1NWGngsVcsNmG8GFpvdcGZu8LIKBAh5Ehi2KFCKnW4VtkgFZ0ikcbIMxPHtoDw=="
 }
